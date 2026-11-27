@@ -25,5 +25,12 @@
   "jb_shops": "1.1.0",
   "jb_stealing": "2.0.0",
   "jb_blacksmith": "1.1.0",
-  "jb_generalstore": "1.1.0"
+  "jb_generalstore": "1.1.0",
+  "jb_crafting": "1.0.0",
+  "jb_farming": "1.0.0",
+  "jb_journal": "1.0.0",
+  "jb_lumberjack": "1.0.0",
+  "jb_mining": "1.0.0",
+  "jb_orders": "1.0.0",
+  "jb_robbing": "1.0.0"
 }
