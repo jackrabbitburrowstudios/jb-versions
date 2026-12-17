@@ -39,5 +39,6 @@
   "jb_hunting": "1.0.0",
   "jb_multijob": "1.0.0",
   "jb_vip": "1.0.0",
-  "jb_admin": "1.0.0"
+  "jb_admin": "1.0.0",
+  "jb_orders": "1.1.0"
 }
